@@ -1,0 +1,16 @@
+# Local generated books & documentation artifacts
+book/
+*.epub
+
+# Go build / test artifacts
+bin/
+dist/
+*.exe
+*.test
+*.out
+coverage.txt
+
+# IDE & OS files
+.DS_Store
+.idea/
+.vscode/
